@@ -1,0 +1,256 @@
+/* NAVBAR */
+nav {
+    background-color: rgb(156, 186, 213);
+}
+.color-active{
+    border-bottom: 5px solid blue;
+}
+.hover-nav:hover{
+    border-bottom: 5px solid blue;
+}
+/* HERO SECTION */
+header {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url("images/1-259-1024x666.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 750px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    text-align: center;
+}
+.content-hero h1 {
+    color: rgb(218, 233, 245);
+    font-size: 70px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+.content-hero p {
+    color: rgb(168, 191, 212);
+    margin-bottom: 35px;
+}
+.btn-anchor {
+    background-color: rgb(38, 47, 125);
+    color: rgb(218, 233, 245);
+    padding: 10px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    display: inline-block;
+}
+.anchor-design a {
+    color: rgb(218, 233, 245);
+    margin-right: 10px;
+}
+.anchor-design a:hover {
+    background-color: rgb(255, 255, 255);
+    color: rgb(107, 110, 118);
+}
+/*Philosophy*/
+.Philosophy{
+    padding: 50px;
+}
+.Philosophy h6{
+    color: rgb(14, 14, 131);
+}
+/* SOME PRODUCTS */
+.some-product {
+    background-color: rgb(236, 243, 249);
+    width: 100%;
+    padding: 50px 20px;
+}
+.some-imgs img {
+    width: 100%;
+    height: 300px;
+    margin-top: 30px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+.some-imgs img:hover {
+    opacity: 0.7;
+}
+.span-color {
+    color: rgb(14, 14, 131);
+    font-weight: bold;
+}
+.some-imgs img {
+    transition: all 0.3s ease;
+    opacity: 0.7;
+}
+
+.some-imgs img.hovered {
+    opacity: 1;
+    transform: scale(1.05);
+}
+/* TEXT & PARAGRAPHS */
+.text {
+    color: rgb(14, 14, 131);
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+}
+.img {
+    width: 20px;
+    height: 80px;
+}
+.p-style {
+    color: rgb(137, 139, 141);
+    font-family: 'Trebuchet MS', sans-serif;
+}
+.anchor-style {
+    color: rgb(14, 14, 131);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* WHAT WE OFFER */
+.WhatWeOffer {
+    padding: 50px 20px;
+}
+.contentWhatWeOffer {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.contentWhatWeOffer h6 {
+    color: rgb(14, 14, 131);
+}
+.contentWhatWeOffer p {
+    color: rgb(81, 82, 83);
+    font-weight: 500;
+}
+.icon-style {
+    color: rgb(109, 109, 175);
+    background-color: rgb(220, 233, 245);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+/* BOOKING SECTION */
+.booking-section {
+    background-color: rgb(236, 243, 249);
+    width: 100%;
+    padding: 90px 20px;
+    text-align: center;
+}
+.booking-section p {
+    color: rgb(68, 69, 69);
+}
+.ContactUsToday-btn {
+    border-radius: 20px;
+    background-color: rgb(38, 47, 125);
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+.ContactUsToday-btn:hover {
+    background-color: rgb(255, 255, 255);
+    color: rgb(107, 110, 118);
+}
+
+/* FOOTER */
+.footer-section {
+    padding: 80px 20px;
+    background: #ffffff;
+    color: #6a6a6a;
+}
+.footer-section a {
+    text-decoration: none;
+    color: #2f2f2f;
+    transition: 0.3s;
+}
+.footer-section a:hover {
+    color: rgb(38, 47, 125);
+}
+.footer-section p {
+    line-height: 28px;
+}
+
+/* SOCIAL ICONS */
+.custom-social {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.custom-social li a {
+    width: 40px;
+    height: 40px;
+    background: #dce5e4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #2f59ad;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.custom-social li a:hover {
+    background: #3c4e8d;
+    color: white;
+}
+
+/* COPYRIGHT */
+.copyright {
+    color: #6a6a6a;
+    font-size: 14px;
+    margin-top: 20px;
+}
+/*btn*/
+#scrollBtn {
+    display: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 99;
+    background-color: rgb(38, 47, 125);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+#scrollBtn:hover {
+    background-color: rgb(14, 14, 131);
+    transform: scale(1.1);
+}
+#scrollBtn i {
+    pointer-events: none;
+}
+/* MEDIA QUERIES RESPONSIVE */
+@media (max-width: 991px) {
+    header {
+        padding: 120px 20px;
+        min-height: 500px;
+    }
+    .content-hero h1 {
+        font-size: 45px;
+    }
+    .content-hero p {
+        font-size: 18px;
+    }
+    .some-imgs img {
+        height: 250px;
+    }
+}
+
+@media (max-width: 575px) {
+    header {
+        padding: 80px 15px;
+        min-height: 400px;
+    }
+    .content-hero h1 {
+        font-size: 30px;
+    }
+    .content-hero p {
+        font-size: 16px;
+    }
+    .some-imgs img {
+        height: 200px;
+    }
+}

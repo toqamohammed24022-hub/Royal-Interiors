@@ -1,0 +1,87 @@
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: #e0e9f7;
+    color: #0e0e83;
+
+}
+/* NAVBAR */
+nav {
+    background-color: rgb(156, 186, 213);
+}
+.color-active{
+    border-bottom: 5px solid blue;
+}
+.hover-nav:hover{
+    border-bottom: 5px solid blue;
+}
+
+.booking-section {
+    text-align: center;
+    padding: 80px 20px 40px 20px;
+    background: linear-gradient(135deg, #2f47a1, #5a7bd8);
+    color: white;
+    border-radius: 15px;
+    width: 100%;
+    height: 300px;
+}
+.booking-header h1 {
+    font-size: 48px;
+    font-weight: 600;
+}
+.booking-form {
+    max-width: 700px;
+    margin: auto ;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    margin-top: 110px;
+}
+
+.booking-form .form-control:focus {
+    border-color: #2f47a1;
+    box-shadow: 0 0 0 0.2rem rgba(47, 71, 161, 0.25);
+}
+
+.booking-form button {
+    background: #2f47a1;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 15px;
+    border: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.booking-form button:hover {
+    background: #5a7bd8;
+    color: white;
+}
+
+.booking-form label {
+    font-weight: 500;
+}
+#scrollBtn {
+    display: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 99;
+    background-color: rgb(38, 47, 125);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+#scrollBtn:hover {
+    background-color: rgb(14, 14, 131);
+    transform: scale(1.1);
+}
+#scrollBtn i {
+    pointer-events: none;
+}

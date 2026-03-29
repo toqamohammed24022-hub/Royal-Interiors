@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Interiors</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="BookConsultation.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+      <nav class="navbar navbar-expand-md navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-2" href="index.html">Royal Interiors</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center text-md-start">
+                    <li class="nav-item"><a class="nav-link active hover-nav me-md-4" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link me-md-4 hover-nav" href="aboutUs.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link me-md-4 hover-nav" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link me-md-4 hover-nav" href="explore.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link me-md-4 color-active" href="BookConsultation.html">Book Consultation</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+  <!-- Header -->
+  <section class="booking-section text-center">
+    <div class="container">
+      <h1 class="booking-header display-5 fw-bold mb-4">Ready to Elevate Your Space?</h1>
+      <p class="mb-0">Whether it's a single room refresh or a complete residential overhaul, we're here to bring</p>
+      <p>your vision to reality with elegance and precision.</p>
+
+      <div class="booking-form">
+        <form id="bookingForm" class="mx-auto" style="max-width: 500px;">
+          <div class="mb-3 text-start">
+            <label for="name" class="form-label">Name*</label>
+            <input type="text" class="form-control" id="name" placeholder="Your Name">
+          </div>
+          <div class="mb-3 text-start">
+            <label for="email" class="form-label">Email*</label>
+            <input type="email" class="form-control" id="email" placeholder="Your Email">
+          </div>
+          <div class="mb-3 text-start">
+            <label for="phone" class="form-label">Phone*</label>
+            <input type="tel" class="form-control" id="phone" placeholder="Your Phone Number">
+          </div>
+          <div class="mb-3 text-start">
+            <label for="date" class="form-label">Preferred Date*</label>
+            <input type="date" class="form-control" id="date">
+          </div>
+          <div class="mb-3 text-start">
+            <label for="time" class="form-label">Preferred Time*</label>
+            <input type="time" class="form-control" id="time">
+          </div>
+          <button type="submit" class="btn w-100">Book Consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- Scroll To Top Button -->
+    <button id="scrollBtn" title="Go to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/mainBook.js"></script>
+</body>
+
+</html>
